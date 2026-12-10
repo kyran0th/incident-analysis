@@ -1,36 +1,36 @@
 1. Nazwa incydentu:
 
-LastPass (2022)
+  LastPass (2022)
 
 2. Organizacja i rok:
 
-LastPass US LP., 2022
+  LastPass US LP., 2022
 
 3. Profil atakującego:
 
-Mimo prób, profilu atakującego nie udało się ustalić.
-Niemniej ustalone zostało, że nie był to żaden defekt produktów LastPass, ani nie został uzyskany nieautoryzowany 
-dostęp do systemów produkcyjnych.
+  Mimo prób, profilu atakującego nie udało się ustalić.
+  Niemniej ustalone zostało, że nie był to żaden defekt produktów LastPass, ani nie został uzyskany nieautoryzowany 
+  dostęp do systemów produkcyjnych.
 
 4. Wektor wejścia,
 
-Pierwszy atak:
-W służbowym laptopie inżyniera oprogramowania wykorzystany został exploit znajdujący się w oprogramowaniu firmy trzeciej.
-Pozwolił on na nieautoryzowany dostęp do chmury środowiska developerskiego.
+  Pierwszy atak:
+  W służbowym laptopie inżyniera oprogramowania wykorzystany został exploit znajdujący się w oprogramowaniu firmy trzeciej.
+  Pozwolił on na nieautoryzowany dostęp do chmury środowiska developerskiego.
 
-Drugi atak:
-Adwersarz wziął za cel starszego inżyniera DevOps przez wykorzystanie podatności zewnętrznego oprogramowania. 
-Atakujący wykorzystał podatności do dostarczenia oprogramowania malware, obejścia zabezpieczeń, oraz uzyskania 
-nieautoryzowanego dostępu do kopii zapasowych w chmurze.
+  Drugi atak:
+  Adwersarz wziął za cel starszego inżyniera DevOps przez wykorzystanie podatności zewnętrznego oprogramowania. 
+  Atakujący wykorzystał podatności do dostarczenia oprogramowania malware, obejścia zabezpieczeń, oraz uzyskania 
+  nieautoryzowanego dostępu do kopii zapasowych w chmurze.
 
 5. Cel działania,
 
-Nie było żadnego kontaktu od atakujących, ani żadnych żądań. Nie udało się więc ustalić motywów działania atakującego.
-Nie ma również żadnych dowodów, by atakujący był zaangażowany w marketing lub sprzedaż jakichkolwiek informacji 
-uzyskanych w trakcie incydentu. W środowisku developerskim nie było jednak żadnych danych klientów.
+  Nie było żadnego kontaktu od atakujących, ani żadnych żądań. Nie udało się więc ustalić motywów działania atakującego.
+  Nie ma również żadnych dowodów, by atakujący był zaangażowany w marketing lub sprzedaż jakichkolwiek informacji 
+  uzyskanych w trakcie incydentu. W środowisku developerskim nie było jednak żadnych danych klientów.
 
-Niemniej, jak zostało później ustalone, pierwszy atak został wykorzystany do zidentyfikowania celów aby zainicjować 
-późniejszy, drugi atak.
+  Niemniej, jak zostało później ustalone, pierwszy atak został wykorzystany do zidentyfikowania celów aby zainicjować 
+  późniejszy, drugi atak.
 
 6. Naruszone elementy CIA:
 
