@@ -15,8 +15,8 @@
 4. Wektor wejścia,
 
   Pierwszy atak:
-  W służbowym laptopie inżyniera oprogramowania wykorzystany został exploit znajdujący się w oprogramowaniu firmy trzeciej.
-  Pozwolił on na nieautoryzowany dostęp do chmury środowiska developerskiego.
+  Służbowy laptop inżyniera oprogramowania został naruszony. Pozwolił on na nieautoryzowany dostęp do chmury środowiska
+  developerskiego.
 
   Drugi atak:
   Adwersarz wziął za cel starszego inżyniera DevOps przez wykorzystanie podatności zewnętrznego oprogramowania. 
@@ -57,9 +57,9 @@ Etap (Co wydarzyło się w incydencie?):
 
 Reconnaissance: 
 
-  Brak dokładnych danych odnośnie tego, w jaki sposób przy pierwszym ataku adwersarz uzyskał dostęp do komputera inżyniera
-  oprogramowania, prócz informacji o wykorzystaniu podatności w oprogramowaniu firmy trzeciej, jednak jego aktywność pozwoliła 
-  na wytypowanie celu do kolejnego ataku, więc możemy wyróżnić poniższe techniki:
+  Brak danych odnośnie tego, w jaki sposób przy pierwszym ataku adwersarz uzyskał dostęp do komputera inżyniera
+  oprogramowania, jednak jego aktywność pozwoliła na wytypowanie celu do kolejnego ataku, więc możemy wyróżnić
+  poniższe techniki:
     - Search Closed Sources (wewnętrzne sekrety systemu, informacje techniczne, kod źródłowy)
     - Gather Victim Identity Information (starszy inżynier DevOps) 
     - Gather Victim Organization Information (wewnętrzne sekrety systemu LastPass, informacje techniczne, kod źródłowy)
